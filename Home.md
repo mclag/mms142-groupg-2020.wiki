@@ -9,12 +9,13 @@ For the syntax guide please open this pdf file: https://guides.github.com/pdfs/m
 
 # How To Add Your Own Gravatar? 
 1. Go to the Gravatar website: https://en.gravatar.com
-2. Sign in using your wordpress account. If you have wordpress account but your email is not a UPOU email you can use it to sign and you can add your UPOU email once you are already log-in.
-3. Once you sign in and you have added your UPOU email a confirmation email will be sent for you to confirm your account.
-4. Just by clicking the site you will be redirected to the Gravatar site and the site will ask you to upload an image.
+2. Sign in using your Wordpress account. If you have Wordpress account but your email is not a UPOU email you can use it to sign in and just  add your UPOU email.
+3. Once you already sign in and you have added your UPOU email a confirmation email will be sent for you to confirm your account.
+4. Just by clicking the link sent to your email you will be redirected to the Gravatar site and it will ask you to upload an image.
 5. Once image is uploaded you can select your preferred email for this image to be used for. 
 6. Click rating for your image and you are all set up. 
-7. For you to use your email for your Guthub account go to this site https://en.gravatar.com/site/check/?fbclid=IwAR2e5EU_nHgPYaDoUL5ebSV21kTwvcRw-iW5NZhtF--6bYgyQ2gwON1JDoY Then type in your email and get the Email Hash: b8b690c5c2c5fef4ad8f3a697a63a5de.Go to _config.yml then under your name paste your Email Hash. 
+7. For you to use your Gravatar for your Guthub account go to this site https://en.gravatar.com/site/check/?fbclid=IwAR2e5EU_nHgPYaDoUL5ebSV21kTwvcRw-iW5NZhtF--6bYgyQ2gwON1JDoY Then type in your email and get the Email Hash: b8b690c5c2c5fef4ad8f3a697a63a5de. 
+8. Go to _config.yml then under your name paste your Email Hash. 
 
 
 # Adding Media On Your Blog Post
