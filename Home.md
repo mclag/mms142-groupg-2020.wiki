@@ -1,4 +1,4 @@
-# Markdown use in GitHub 
+# Markdown Use In GitHub 
 
 
 Markdown is a way to style text on the web. You control the display of the document; formaing words as
@@ -7,7 +7,7 @@ Markdown is just regular text with a few non-alphabetic characters thrown in, li
 
 For the syntax guide please open this pdf file: https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf
 
-# How to Add Your Own Gravatar? 
+# How To Add Your Own Gravatar? 
 1. Go to the Gravatar website: https://en.gravatar.com
 2. Sign in using your wordpress account. If you have wordpress account but your email is not a UPOU email you can use it to sign and you can add your UPOU email once you are already log-in.
 3. Once you sign in and you have added your UPOU email a confirmation email will be sent for you to confirm your account.
@@ -17,7 +17,7 @@ For the syntax guide please open this pdf file: https://guides.github.com/pdfs/m
 7. For you to use your email for your Guthub account go to this site https://en.gravatar.com/site/check/?fbclid=IwAR2e5EU_nHgPYaDoUL5ebSV21kTwvcRw-iW5NZhtF--6bYgyQ2gwON1JDoY Then type in your email and get the Email Hash: b8b690c5c2c5fef4ad8f3a697a63a5de.Go to _config.yml then under your name paste your Email Hash. 
 
 
-# Adding Media on your Blog Post
+# Adding Media On Your Blog Post
 Please follow the instruction on this video for you to add any media on your blog post.
 
 Video Link: https://www.youtube.com/watch?v=2ivKEj3ksPk&fbclid=IwAR0EsDKRdvc4zdQxKXGEVIIViVU_MDV8k91eewruN_bYuyCe8uXa1ewwrKw
