@@ -20,6 +20,7 @@ For the syntax guide please open this pdf file: https://guides.github.com/pdfs/m
 
 # Adding Media on your Blog Post
 Please follow the instruction on this video for you to add any media on your blog post.
+
 Video Link: https://www.youtube.com/watch?v=2ivKEj3ksPk&fbclid=IwAR0EsDKRdvc4zdQxKXGEVIIViVU_MDV8k91eewruN_bYuyCe8uXa1ewwrKw
 
 
