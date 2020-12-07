@@ -1,6 +1,8 @@
-#  Markdown use in GitHub
-## Syntax guide
+## Markdown use in GitHub 
 
-(# This is an <h1> tag)
-(## This is an <h2> tag)
-(###### This is an <h6> tag)
+
+Markdown is a way to style text on the web. You control the display of the document; formaing words as
+bold or italic, adding images, and creating lists are just a few of the things we can do with Markdown. Mostly,
+Markdown is just regular text with a few non-alphabetic characters thrown in, like # or r *. 
+
+For the syntax guide please open this pdf file: https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf
