@@ -14,8 +14,7 @@ For the syntax guide please open this pdf file: https://guides.github.com/pdfs/m
 4. Just by clicking the site you will be redirected to the Gravatar site and the site will ask you to upload an image.
 5. Once image is uploaded you can select your preferred email for this image to be used for. 
 6. Click rating for your image and you are all set up. 
-7. For you to use your email for your Guthub account go to this site https://en.gravatar.com/site/check/?fbclid=IwAR2e5EU_nHgPYaDoUL5ebSV21kTwvcRw-iW5NZhtF--6bYgyQ2gwON1JDoY
-8. Then type in your email and get the Email Hash: b8b690c5c2c5fef4ad8f3a697a63a5de then paste it on our _config.yml then go to author and under your name paste your Email Hash. 
+7. For you to use your email for your Guthub account go to this site https://en.gravatar.com/site/check/?fbclid=IwAR2e5EU_nHgPYaDoUL5ebSV21kTwvcRw-iW5NZhtF--6bYgyQ2gwON1JDoY Then type in your email and get the Email Hash: b8b690c5c2c5fef4ad8f3a697a63a5de.Go to _config.yml then under your name paste your Email Hash. 
 
 
 # Adding Media on your Blog Post
