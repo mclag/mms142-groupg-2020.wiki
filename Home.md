@@ -24,3 +24,5 @@ Please follow the instruction on this video for you to add any media on your blo
 Video Link: https://www.youtube.com/watch?v=2ivKEj3ksPk&fbclid=IwAR0EsDKRdvc4zdQxKXGEVIIViVU_MDV8k91eewruN_bYuyCe8uXa1ewwrKw
 
 
+# Highlighting  References
+To highlight your references just enclosed it in angle bracket </>. < opening angle bracket before the link then put this at the end of the link />.
